@@ -1,6 +1,6 @@
-Student Management System v8.4 - Full Admin Menu + Password Hashing (bcrypt)
+Student Management System v1 - Full Admin Menu + Password Hashing (bcrypt)
 
-What's new in v8.4:
+What's new in v1:
 - Full hierarchical Admin menu (Student / Teacher / Subject / Enrollment / Utilities)
 - Password hashing using bcrypt (install dependency below)
 - All previous features retained: attendance, marks, enrollment, exports, imports, audit logs.
